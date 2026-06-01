@@ -1,0 +1,20 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Выучить GET запрос",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "title": "Сделать POST запрос",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "title": "Попробовать PATCH и DELETE",
+      "completed": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
